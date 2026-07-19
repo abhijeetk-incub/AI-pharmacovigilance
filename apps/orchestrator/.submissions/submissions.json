@@ -1,0 +1,2450 @@
+{
+  "83a1d7e7-5056-427e-b552-853268167e7d": {
+    "submission_id": "83a1d7e7-5056-427e-b552-853268167e7d",
+    "case_id": "11111111-1111-4111-8111-111111111111",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-11111111",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "J.D.",
+        "age": 68,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Diltiazem",
+        "who_dd_code": "WD-000101",
+        "indication": "atrial fibrillation",
+        "dose": "120mg"
+      },
+      "reaction": {
+        "meddra_pt": "Hypotension",
+        "meddra_code": "10021097",
+        "onset_date": "2026-05-02",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 68-years-old male patient (J.D.) experienced severe hypotension and dizziness following administration of Diltiazem prescribed for atrial fibrillation. Onset: 2026-05-02. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Hypotension (10021097)."
+    },
+    "created_at": "2026-07-09T10:28:48.042Z",
+    "updated_at": "2026-07-09T10:28:48.042Z"
+  },
+  "f07e2ea1-32c8-477c-b98d-f0140a0a9378": {
+    "submission_id": "f07e2ea1-32c8-477c-b98d-f0140a0a9378",
+    "case_id": "22222222-2222-4222-8222-222222222222",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-22222222",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "M.K.",
+        "age": 55,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Metformin",
+        "who_dd_code": "WD-000102",
+        "indication": "type 2 diabetes",
+        "dose": "1000mg BID"
+      },
+      "reaction": {
+        "meddra_pt": "Lactic acidosis",
+        "meddra_code": "10023676",
+        "onset_date": "2026-04-18",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 55-years-old female patient (M.K.) experienced lactic acidosis with severe fatigue and rapid breathing following administration of Metformin prescribed for type 2 diabetes. Onset: 2026-04-18. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Lactic acidosis (10023676)."
+    },
+    "created_at": "2026-07-09T10:28:48.416Z",
+    "updated_at": "2026-07-09T10:28:48.416Z"
+  },
+  "f752f0fb-564a-41b4-8658-ba17b8db335a": {
+    "submission_id": "f752f0fb-564a-41b4-8658-ba17b8db335a",
+    "case_id": "33333333-3333-4333-8333-333333333333",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-33333333",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "R.S.",
+        "age": 60,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Atorvastatin",
+        "who_dd_code": "WD-000103",
+        "indication": "hypercholesterolaemia",
+        "dose": "40mg"
+      },
+      "reaction": {
+        "meddra_pt": "Myalgia",
+        "meddra_code": "10028411",
+        "onset_date": "2026-05-10",
+        "outcome": "not_recovered",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 60-years-old male patient (R.S.) experienced muscle pain in thighs and shoulders following administration of Atorvastatin prescribed for hypercholesterolaemia. Onset: 2026-05-10. Outcome: not_recovered. The event was assessed as serious, coded to MedDRA PT Myalgia (10028411)."
+    },
+    "created_at": "2026-07-09T10:28:48.817Z",
+    "updated_at": "2026-07-09T10:28:48.817Z"
+  },
+  "dbb8ebd2-7cee-4d80-adde-16f79d57fe38": {
+    "submission_id": "dbb8ebd2-7cee-4d80-adde-16f79d57fe38",
+    "case_id": "44444444-4444-4444-8444-444444444444",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-44444444",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "pharmacist",
+      "patient": {
+        "initials": "A.B.",
+        "age": 72,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Warfarin",
+        "who_dd_code": "WD-000104",
+        "indication": "atrial fibrillation",
+        "dose": "5mg daily"
+      },
+      "reaction": {
+        "meddra_pt": "Gastrointestinal haemorrhage",
+        "meddra_code": "10017955",
+        "onset_date": "2026-03-28",
+        "outcome": "recovered",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 72-years-old female patient (A.B.) experienced gastrointestinal hemorrhage, INR 6.8 following administration of Warfarin prescribed for atrial fibrillation. Onset: 2026-03-28. Outcome: recovered. The event was assessed as serious, coded to MedDRA PT Gastrointestinal haemorrhage (10017955)."
+    },
+    "created_at": "2026-07-09T10:28:49.197Z",
+    "updated_at": "2026-07-09T10:28:49.197Z"
+  },
+  "59a3bb40-f216-45c6-bb71-1daaf4914d10": {
+    "submission_id": "59a3bb40-f216-45c6-bb71-1daaf4914d10",
+    "case_id": "55555555-5555-4555-8555-555555555555",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-55555555",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "T.N.",
+        "age": 45,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Lisinopril",
+        "who_dd_code": "WD-000105",
+        "indication": "hypertension",
+        "dose": "10mg"
+      },
+      "reaction": {
+        "meddra_pt": "Angioedema",
+        "meddra_code": "10002424",
+        "onset_date": "2026-05-14",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 45-years-old male patient (T.N.) experienced angioedema (lip and tongue swelling) following administration of Lisinopril prescribed for hypertension. Onset: 2026-05-14. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Angioedema (10002424)."
+    },
+    "created_at": "2026-07-09T10:28:49.521Z",
+    "updated_at": "2026-07-09T10:28:49.521Z"
+  },
+  "cc7be831-1ba3-45cf-8468-1f9644d7a88f": {
+    "submission_id": "cc7be831-1ba3-45cf-8468-1f9644d7a88f",
+    "case_id": "66666666-6666-4666-8666-666666666666",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-66666666",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "M.K.",
+        "age": 55,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Metformin",
+        "who_dd_code": "WD-000102",
+        "indication": "type 2 diabetes",
+        "dose": "1000mg BID"
+      },
+      "reaction": {
+        "meddra_pt": "Lactic acidosis",
+        "meddra_code": "10023676",
+        "onset_date": "2026-04-18",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 55-years-old female patient (M.K.) experienced lactic acidosis with fatigue and hyperventilation following administration of Metformin prescribed for type 2 diabetes. Onset: 2026-04-18. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Lactic acidosis (10023676)."
+    },
+    "created_at": "2026-07-09T10:28:49.837Z",
+    "updated_at": "2026-07-09T10:28:49.837Z"
+  },
+  "58d33125-699f-4d6a-a516-d2c388751aa2": {
+    "submission_id": "58d33125-699f-4d6a-a516-d2c388751aa2",
+    "case_id": "77777777-7777-4777-8777-777777777777",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-77777777",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "L.P.",
+        "age": 50,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "weight management",
+        "dose": "0.5mg weekly"
+      },
+      "reaction": {
+        "meddra_pt": "Vomiting",
+        "meddra_code": "10047700",
+        "onset_date": "2026-05-05",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": false,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 50-years-old female patient (L.P.) experienced persistent nausea and vomiting following administration of Semaglutide prescribed for weight management. Onset: 2026-05-05. Outcome: recovering. The event was assessed as non_serious, coded to MedDRA PT Vomiting (10047700)."
+    },
+    "created_at": "2026-07-09T10:28:50.149Z",
+    "updated_at": "2026-07-09T10:28:50.149Z"
+  },
+  "16b444ed-f27c-4430-b6a4-275de391a84e": {
+    "submission_id": "16b444ed-f27c-4430-b6a4-275de391a84e",
+    "case_id": "88888888-8888-4888-8888-888888888888",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-88888888",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "G.H.",
+        "age": 47,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "type 2 diabetes",
+        "dose": "1mg weekly"
+      },
+      "reaction": {
+        "meddra_pt": "Pancreatitis acute",
+        "meddra_code": "10033647",
+        "onset_date": "2026-05-20",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 47-years-old male patient (G.H.) experienced acute pancreatitis (lipase 8x ULN) following administration of Semaglutide prescribed for type 2 diabetes. Onset: 2026-05-20. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Pancreatitis acute (10033647)."
+    },
+    "created_at": "2026-07-09T10:28:50.452Z",
+    "updated_at": "2026-07-09T10:28:50.452Z"
+  },
+  "d580a98a-928d-43ba-819e-2613ef73c59d": {
+    "submission_id": "d580a98a-928d-43ba-819e-2613ef73c59d",
+    "case_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-AAAAAAAA",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "E.W.",
+        "age": 61,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "weight management",
+        "dose": "2.4mg weekly"
+      },
+      "reaction": {
+        "meddra_pt": "Pancreatitis acute",
+        "meddra_code": "10033647",
+        "onset_date": "2026-05-25",
+        "outcome": "not_recovered",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 61-years-old male patient (E.W.) experienced necrotising acute pancreatitis, organ support following administration of Semaglutide prescribed for weight management. Onset: 2026-05-25. Outcome: not_recovered. The event was assessed as serious, coded to MedDRA PT Pancreatitis acute (10033647)."
+    },
+    "created_at": "2026-07-09T10:28:50.864Z",
+    "updated_at": "2026-07-09T10:28:50.864Z"
+  },
+  "53b4884b-6bd5-4f80-b801-9a6e12781ee4": {
+    "submission_id": "53b4884b-6bd5-4f80-b801-9a6e12781ee4",
+    "case_id": "11111111-1111-4111-8111-111111111111",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-11111111",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "J.D.",
+        "age": 68,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Diltiazem",
+        "who_dd_code": "WD-000101",
+        "indication": "atrial fibrillation",
+        "dose": "120mg"
+      },
+      "reaction": {
+        "meddra_pt": "Hypotension",
+        "meddra_code": "10021097",
+        "onset_date": "2026-05-02",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 68-years-old male patient (J.D.) experienced severe hypotension and dizziness following administration of Diltiazem prescribed for atrial fibrillation. Onset: 2026-05-02. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Hypotension (10021097)."
+    },
+    "created_at": "2026-07-09T10:31:22.312Z",
+    "updated_at": "2026-07-09T10:31:22.312Z"
+  },
+  "f135ad92-1ffd-47e6-a97b-c3cdf42e17b4": {
+    "submission_id": "f135ad92-1ffd-47e6-a97b-c3cdf42e17b4",
+    "case_id": "22222222-2222-4222-8222-222222222222",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-22222222",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "M.K.",
+        "age": 55,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Metformin",
+        "who_dd_code": "WD-000102",
+        "indication": "type 2 diabetes",
+        "dose": "1000mg BID"
+      },
+      "reaction": {
+        "meddra_pt": "Lactic acidosis",
+        "meddra_code": "10023676",
+        "onset_date": "2026-04-18",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 55-years-old female patient (M.K.) experienced lactic acidosis with severe fatigue and rapid breathing following administration of Metformin prescribed for type 2 diabetes. Onset: 2026-04-18. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Lactic acidosis (10023676)."
+    },
+    "created_at": "2026-07-09T10:31:22.562Z",
+    "updated_at": "2026-07-09T10:31:22.562Z"
+  },
+  "24962a68-1f80-4341-9c90-7ed30e4c39e4": {
+    "submission_id": "24962a68-1f80-4341-9c90-7ed30e4c39e4",
+    "case_id": "33333333-3333-4333-8333-333333333333",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-33333333",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "R.S.",
+        "age": 60,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Atorvastatin",
+        "who_dd_code": "WD-000103",
+        "indication": "hypercholesterolaemia",
+        "dose": "40mg"
+      },
+      "reaction": {
+        "meddra_pt": "Myalgia",
+        "meddra_code": "10028411",
+        "onset_date": "2026-05-10",
+        "outcome": "not_recovered",
+        "seriousness": {
+          "serious": false,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 60-years-old male patient (R.S.) experienced muscle pain in thighs and shoulders following administration of Atorvastatin prescribed for hypercholesterolaemia. Onset: 2026-05-10. Outcome: not_recovered. The event was assessed as non_serious, coded to MedDRA PT Myalgia (10028411)."
+    },
+    "created_at": "2026-07-09T10:31:22.814Z",
+    "updated_at": "2026-07-09T10:31:22.814Z"
+  },
+  "606b129a-f2b8-4647-b5d1-5c62852fe5a3": {
+    "submission_id": "606b129a-f2b8-4647-b5d1-5c62852fe5a3",
+    "case_id": "44444444-4444-4444-8444-444444444444",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-44444444",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "pharmacist",
+      "patient": {
+        "initials": "A.B.",
+        "age": 72,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Warfarin",
+        "who_dd_code": "WD-000104",
+        "indication": "atrial fibrillation",
+        "dose": "5mg daily"
+      },
+      "reaction": {
+        "meddra_pt": "Gastrointestinal haemorrhage",
+        "meddra_code": "10017955",
+        "onset_date": "2026-03-28",
+        "outcome": "recovered",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 72-years-old female patient (A.B.) experienced gastrointestinal hemorrhage, INR 6.8 following administration of Warfarin prescribed for atrial fibrillation. Onset: 2026-03-28. Outcome: recovered. The event was assessed as serious, coded to MedDRA PT Gastrointestinal haemorrhage (10017955)."
+    },
+    "created_at": "2026-07-09T10:31:23.063Z",
+    "updated_at": "2026-07-09T10:31:23.063Z"
+  },
+  "bb6c63c4-d14e-4590-8f0b-7bac9e110ea2": {
+    "submission_id": "bb6c63c4-d14e-4590-8f0b-7bac9e110ea2",
+    "case_id": "55555555-5555-4555-8555-555555555555",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-55555555",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "T.N.",
+        "age": 45,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Lisinopril",
+        "who_dd_code": "WD-000105",
+        "indication": "hypertension",
+        "dose": "10mg"
+      },
+      "reaction": {
+        "meddra_pt": "Angioedema",
+        "meddra_code": "10002424",
+        "onset_date": "2026-05-14",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 45-years-old male patient (T.N.) experienced angioedema (lip and tongue swelling) following administration of Lisinopril prescribed for hypertension. Onset: 2026-05-14. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Angioedema (10002424)."
+    },
+    "created_at": "2026-07-09T10:31:23.299Z",
+    "updated_at": "2026-07-09T10:31:23.299Z"
+  },
+  "72525da5-e113-408c-9f01-a8d9dedd7b92": {
+    "submission_id": "72525da5-e113-408c-9f01-a8d9dedd7b92",
+    "case_id": "66666666-6666-4666-8666-666666666666",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-66666666",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "M.K.",
+        "age": 55,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Metformin",
+        "who_dd_code": "WD-000102",
+        "indication": "type 2 diabetes",
+        "dose": "1000mg BID"
+      },
+      "reaction": {
+        "meddra_pt": "Lactic acidosis",
+        "meddra_code": "10023676",
+        "onset_date": "2026-04-18",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 55-years-old female patient (M.K.) experienced lactic acidosis with fatigue and hyperventilation following administration of Metformin prescribed for type 2 diabetes. Onset: 2026-04-18. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Lactic acidosis (10023676)."
+    },
+    "created_at": "2026-07-09T10:31:23.585Z",
+    "updated_at": "2026-07-09T10:31:23.585Z"
+  },
+  "676074c3-c973-4682-bfda-c6ad8090a500": {
+    "submission_id": "676074c3-c973-4682-bfda-c6ad8090a500",
+    "case_id": "77777777-7777-4777-8777-777777777777",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-77777777",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "L.P.",
+        "age": 50,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "weight management",
+        "dose": "0.5mg weekly"
+      },
+      "reaction": {
+        "meddra_pt": "Vomiting",
+        "meddra_code": "10047700",
+        "onset_date": "2026-05-05",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": false,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 50-years-old female patient (L.P.) experienced persistent nausea and vomiting following administration of Semaglutide prescribed for weight management. Onset: 2026-05-05. Outcome: recovering. The event was assessed as non_serious, coded to MedDRA PT Vomiting (10047700)."
+    },
+    "created_at": "2026-07-09T10:31:23.854Z",
+    "updated_at": "2026-07-09T10:31:23.854Z"
+  },
+  "b81f94ec-3f47-461d-a4d0-bbbc63f8a290": {
+    "submission_id": "b81f94ec-3f47-461d-a4d0-bbbc63f8a290",
+    "case_id": "88888888-8888-4888-8888-888888888888",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-88888888",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "G.H.",
+        "age": 47,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "type 2 diabetes",
+        "dose": "1mg weekly"
+      },
+      "reaction": {
+        "meddra_pt": "Pancreatitis acute",
+        "meddra_code": "10033647",
+        "onset_date": "2026-05-20",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 47-years-old male patient (G.H.) experienced acute pancreatitis (lipase 8x ULN) following administration of Semaglutide prescribed for type 2 diabetes. Onset: 2026-05-20. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Pancreatitis acute (10033647)."
+    },
+    "created_at": "2026-07-09T10:31:24.065Z",
+    "updated_at": "2026-07-09T10:31:24.065Z"
+  },
+  "bdefb139-a3ba-4008-aed0-c85c0528af5a": {
+    "submission_id": "bdefb139-a3ba-4008-aed0-c85c0528af5a",
+    "case_id": "99999999-9999-4999-8999-999999999999",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-99999999",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "D.M.",
+        "age": 52,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "type 2 diabetes",
+        "dose": null
+      },
+      "reaction": {
+        "meddra_pt": "Pancreatitis acute",
+        "meddra_code": "10033647",
+        "onset_date": "2026-05-22",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 52-years-old female patient (D.M.) experienced acute pancreatitis following administration of Semaglutide prescribed for type 2 diabetes. Onset: 2026-05-22. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Pancreatitis acute (10033647)."
+    },
+    "created_at": "2026-07-09T10:31:24.253Z",
+    "updated_at": "2026-07-09T10:31:24.253Z"
+  },
+  "8be93516-bc77-4fd5-9c30-d3eaaa53b27d": {
+    "submission_id": "8be93516-bc77-4fd5-9c30-d3eaaa53b27d",
+    "case_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-AAAAAAAA",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "E.W.",
+        "age": 61,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "weight management",
+        "dose": "2.4mg weekly"
+      },
+      "reaction": {
+        "meddra_pt": "Pancreatitis acute",
+        "meddra_code": "10033647",
+        "onset_date": "2026-05-25",
+        "outcome": "not_recovered",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 61-years-old male patient (E.W.) experienced necrotising acute pancreatitis, organ support following administration of Semaglutide prescribed for weight management. Onset: 2026-05-25. Outcome: not_recovered. The event was assessed as serious, coded to MedDRA PT Pancreatitis acute (10033647)."
+    },
+    "created_at": "2026-07-09T10:31:24.469Z",
+    "updated_at": "2026-07-09T10:31:24.469Z"
+  },
+  "04029195-6f0a-45a4-9264-24e6881032ea": {
+    "submission_id": "04029195-6f0a-45a4-9264-24e6881032ea",
+    "case_id": "11111111-1111-4111-8111-111111111111",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-11111111",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "J.D.",
+        "age": 68,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Cardizem (diltiazem)",
+        "who_dd_code": "WD-000101",
+        "indication": "atrial fibrillation",
+        "dose": "120mg"
+      },
+      "reaction": {
+        "meddra_pt": "Hypotension",
+        "meddra_code": "10021097",
+        "onset_date": "2026-05-02",
+        "outcome": "Hospitalized overnight for observation and IV fluids",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": true
+          }
+        }
+      },
+      "narrative": "A 68-year-old male patient (initials J.D.) with a body weight of 24 kg developed severe hypotension (blood pressure 78/44) and dizziness following administration of the suspect drug Cardizem (diltiazem), given orally at a dose of 120 mg for atrial fibrillation. According to the reporter, the event began approximately 6 hours after starting the drug, with an onset date of 2026-05-02. The event was coded as Hypotension (MedDRA code 10021097). As an outcome, the patient was hospitalized overnight for observation and IV fluids. The case was assessed as serious with an expedited priority, meeting the seriousness criteria of hospitalization and other medically important condition, on the basis that severe hypotension requiring IV fluid intervention is a medically significant event. The case was reported by Dr. M. Alvarez, a physician (described as a cardiologist in the narrative)."
+    },
+    "created_at": "2026-07-09T10:34:16.260Z",
+    "updated_at": "2026-07-09T10:34:16.260Z"
+  },
+  "d399b0b8-be0a-4714-b727-4136a717bc45": {
+    "submission_id": "d399b0b8-be0a-4714-b727-4136a717bc45",
+    "case_id": "11111111-1111-4111-8111-111111111111",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-11111111",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "J.D.",
+        "age": 68,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Diltiazem",
+        "who_dd_code": "WD-000101",
+        "indication": "atrial fibrillation",
+        "dose": "120mg"
+      },
+      "reaction": {
+        "meddra_pt": "Hypotension",
+        "meddra_code": "10021097",
+        "onset_date": "2026-05-02",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 68-years-old male patient (J.D.) experienced severe hypotension and dizziness following administration of Diltiazem prescribed for atrial fibrillation. Onset: 2026-05-02. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Hypotension (10021097)."
+    },
+    "created_at": "2026-07-09T10:35:09.768Z",
+    "updated_at": "2026-07-09T10:35:09.768Z"
+  },
+  "95f14837-98c7-478b-bd5c-8d0f7544f84f": {
+    "submission_id": "95f14837-98c7-478b-bd5c-8d0f7544f84f",
+    "case_id": "22222222-2222-4222-8222-222222222222",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-22222222",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "M.K.",
+        "age": 55,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Metformin",
+        "who_dd_code": "WD-000102",
+        "indication": "type 2 diabetes",
+        "dose": "1000mg BID"
+      },
+      "reaction": {
+        "meddra_pt": "Lactic acidosis",
+        "meddra_code": "10023676",
+        "onset_date": "2026-04-18",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 55-years-old female patient (M.K.) experienced lactic acidosis with severe fatigue and rapid breathing following administration of Metformin prescribed for type 2 diabetes. Onset: 2026-04-18. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Lactic acidosis (10023676)."
+    },
+    "created_at": "2026-07-09T10:35:09.952Z",
+    "updated_at": "2026-07-09T10:35:09.952Z"
+  },
+  "7c465ae5-946d-43f1-95f9-c78de4ea73b7": {
+    "submission_id": "7c465ae5-946d-43f1-95f9-c78de4ea73b7",
+    "case_id": "33333333-3333-4333-8333-333333333333",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-33333333",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "R.S.",
+        "age": 60,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Atorvastatin",
+        "who_dd_code": "WD-000103",
+        "indication": "hypercholesterolaemia",
+        "dose": "40mg"
+      },
+      "reaction": {
+        "meddra_pt": "Myalgia",
+        "meddra_code": "10028411",
+        "onset_date": "2026-05-10",
+        "outcome": "not_recovered",
+        "seriousness": {
+          "serious": false,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 60-years-old male patient (R.S.) experienced muscle pain in thighs and shoulders following administration of Atorvastatin prescribed for hypercholesterolaemia. Onset: 2026-05-10. Outcome: not_recovered. The event was assessed as non_serious, coded to MedDRA PT Myalgia (10028411)."
+    },
+    "created_at": "2026-07-09T10:35:10.128Z",
+    "updated_at": "2026-07-09T10:35:10.128Z"
+  },
+  "ada2edb0-a790-4db4-94be-f3091e659d92": {
+    "submission_id": "ada2edb0-a790-4db4-94be-f3091e659d92",
+    "case_id": "44444444-4444-4444-8444-444444444444",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-44444444",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "pharmacist",
+      "patient": {
+        "initials": "A.B.",
+        "age": 72,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Warfarin",
+        "who_dd_code": "WD-000104",
+        "indication": "atrial fibrillation",
+        "dose": "5mg daily"
+      },
+      "reaction": {
+        "meddra_pt": "Gastrointestinal haemorrhage",
+        "meddra_code": "10017955",
+        "onset_date": "2026-03-28",
+        "outcome": "recovered",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 72-years-old female patient (A.B.) experienced gastrointestinal hemorrhage, INR 6.8 following administration of Warfarin prescribed for atrial fibrillation. Onset: 2026-03-28. Outcome: recovered. The event was assessed as serious, coded to MedDRA PT Gastrointestinal haemorrhage (10017955)."
+    },
+    "created_at": "2026-07-09T10:35:10.305Z",
+    "updated_at": "2026-07-09T10:35:10.305Z"
+  },
+  "2151e04f-5d07-46d0-a577-97afc8aac748": {
+    "submission_id": "2151e04f-5d07-46d0-a577-97afc8aac748",
+    "case_id": "55555555-5555-4555-8555-555555555555",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-55555555",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "T.N.",
+        "age": 45,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Lisinopril",
+        "who_dd_code": "WD-000105",
+        "indication": "hypertension",
+        "dose": "10mg"
+      },
+      "reaction": {
+        "meddra_pt": "Angioedema",
+        "meddra_code": "10002424",
+        "onset_date": "2026-05-14",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 45-years-old male patient (T.N.) experienced angioedema (lip and tongue swelling) following administration of Lisinopril prescribed for hypertension. Onset: 2026-05-14. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Angioedema (10002424)."
+    },
+    "created_at": "2026-07-09T10:35:10.458Z",
+    "updated_at": "2026-07-09T10:35:10.458Z"
+  },
+  "555f2168-b457-4cbb-85a4-bdd28c69bbf0": {
+    "submission_id": "555f2168-b457-4cbb-85a4-bdd28c69bbf0",
+    "case_id": "66666666-6666-4666-8666-666666666666",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-66666666",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "M.K.",
+        "age": 55,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Metformin",
+        "who_dd_code": "WD-000102",
+        "indication": "type 2 diabetes",
+        "dose": "1000mg BID"
+      },
+      "reaction": {
+        "meddra_pt": "Lactic acidosis",
+        "meddra_code": "10023676",
+        "onset_date": "2026-04-18",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 55-years-old female patient (M.K.) experienced lactic acidosis with fatigue and hyperventilation following administration of Metformin prescribed for type 2 diabetes. Onset: 2026-04-18. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Lactic acidosis (10023676)."
+    },
+    "created_at": "2026-07-09T10:35:10.689Z",
+    "updated_at": "2026-07-09T10:35:10.689Z"
+  },
+  "fd19121d-0d10-4205-98ac-de83eff07c2f": {
+    "submission_id": "fd19121d-0d10-4205-98ac-de83eff07c2f",
+    "case_id": "77777777-7777-4777-8777-777777777777",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-77777777",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "L.P.",
+        "age": 50,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "weight management",
+        "dose": "0.5mg weekly"
+      },
+      "reaction": {
+        "meddra_pt": "Vomiting",
+        "meddra_code": "10047700",
+        "onset_date": "2026-05-05",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": false,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 50-years-old female patient (L.P.) experienced persistent nausea and vomiting following administration of Semaglutide prescribed for weight management. Onset: 2026-05-05. Outcome: recovering. The event was assessed as non_serious, coded to MedDRA PT Vomiting (10047700)."
+    },
+    "created_at": "2026-07-09T10:35:10.890Z",
+    "updated_at": "2026-07-09T10:35:10.890Z"
+  },
+  "912f1fec-9ad4-478c-8447-01e90f44985d": {
+    "submission_id": "912f1fec-9ad4-478c-8447-01e90f44985d",
+    "case_id": "88888888-8888-4888-8888-888888888888",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-88888888",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "G.H.",
+        "age": 47,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "type 2 diabetes",
+        "dose": "1mg weekly"
+      },
+      "reaction": {
+        "meddra_pt": "Pancreatitis acute",
+        "meddra_code": "10033647",
+        "onset_date": "2026-05-20",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 47-years-old male patient (G.H.) experienced acute pancreatitis (lipase 8x ULN) following administration of Semaglutide prescribed for type 2 diabetes. Onset: 2026-05-20. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Pancreatitis acute (10033647)."
+    },
+    "created_at": "2026-07-09T10:35:11.048Z",
+    "updated_at": "2026-07-09T10:35:11.048Z"
+  },
+  "889b84af-179c-434f-8f93-650510ee505d": {
+    "submission_id": "889b84af-179c-434f-8f93-650510ee505d",
+    "case_id": "99999999-9999-4999-8999-999999999999",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-99999999",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "D.M.",
+        "age": 52,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "type 2 diabetes",
+        "dose": null
+      },
+      "reaction": {
+        "meddra_pt": "Pancreatitis acute",
+        "meddra_code": "10033647",
+        "onset_date": "2026-05-22",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 52-years-old female patient (D.M.) experienced acute pancreatitis following administration of Semaglutide prescribed for type 2 diabetes. Onset: 2026-05-22. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Pancreatitis acute (10033647)."
+    },
+    "created_at": "2026-07-09T10:35:11.181Z",
+    "updated_at": "2026-07-09T10:35:11.181Z"
+  },
+  "3ec32f28-199a-4bb5-82c9-7d296c9d9d42": {
+    "submission_id": "3ec32f28-199a-4bb5-82c9-7d296c9d9d42",
+    "case_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-AAAAAAAA",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "E.W.",
+        "age": 61,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "weight management",
+        "dose": "2.4mg weekly"
+      },
+      "reaction": {
+        "meddra_pt": "Pancreatitis acute",
+        "meddra_code": "10033647",
+        "onset_date": "2026-05-25",
+        "outcome": "not_recovered",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 61-years-old male patient (E.W.) experienced necrotising acute pancreatitis, organ support following administration of Semaglutide prescribed for weight management. Onset: 2026-05-25. Outcome: not_recovered. The event was assessed as serious, coded to MedDRA PT Pancreatitis acute (10033647)."
+    },
+    "created_at": "2026-07-09T10:35:11.322Z",
+    "updated_at": "2026-07-09T10:35:11.322Z"
+  },
+  "2bb1bac9-657b-4da7-b7a2-75fa7c60f251": {
+    "submission_id": "2bb1bac9-657b-4da7-b7a2-75fa7c60f251",
+    "case_id": "507e2d03-9d11-4c2c-b75f-749e6157991a",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-507E2D03",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "J.D.",
+        "age": 68,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Cardizem (diltiazem)",
+        "who_dd_code": "WD-000101",
+        "indication": "admitted overnight",
+        "dose": "120mg"
+      },
+      "reaction": {
+        "meddra_pt": "Hypotension",
+        "meddra_code": "10021097",
+        "onset_date": "2026-05-02",
+        "outcome": "hospitalized",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "This case concerns a 68-year-old male patient (initials J.D.) who developed severe hypotension with onset on 2026-05-02. The event occurred approximately 6 hours after starting the suspect drug Cardizem (diltiazem) 120mg, administered orally, per the case narrative. The reported event 'severe hypotension' was coded to the MedDRA preferred term Hypotension (MedDRA code 10021097). The patient was hospitalized (admitted overnight) for management of the event. The case has been assessed as serious with expedited priority, meeting the hospitalization seriousness criterion; no death, life-threatening condition, disability, or congenital anomaly was reported. The case was reported by Dr. M. Alvarez, a physician."
+    },
+    "created_at": "2026-07-13T09:10:59.128Z",
+    "updated_at": "2026-07-13T09:10:59.128Z"
+  },
+  "bf5ed4f5-ae4d-4051-851a-d54083fd468c": {
+    "submission_id": "bf5ed4f5-ae4d-4051-851a-d54083fd468c",
+    "case_id": "33333333-3333-4333-8333-333333333333",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-33333333",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "R.S.",
+        "age": 60,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Atorvastatin",
+        "who_dd_code": "WD-000103",
+        "indication": "hypercholesterolaemia",
+        "dose": "40mg"
+      },
+      "reaction": {
+        "meddra_pt": "Myalgia",
+        "meddra_code": "10028411",
+        "onset_date": "2026-05-10",
+        "outcome": "not_recovered",
+        "seriousness": {
+          "serious": false,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 60-years-old male patient (R.S.) experienced muscle pain in thighs and shoulders following administration of Atorvastatin prescribed for hypercholesterolaemia. Onset: 2026-05-10. Outcome: not_recovered. The event was assessed as non_serious, coded to MedDRA PT Myalgia (10028411)."
+    },
+    "created_at": "2026-07-13T11:13:05.222Z",
+    "updated_at": "2026-07-13T11:13:05.222Z"
+  },
+  "3167b55b-03d8-4b48-b2ea-b0f64d390c20": {
+    "submission_id": "3167b55b-03d8-4b48-b2ea-b0f64d390c20",
+    "case_id": "11111111-1111-4111-8111-111111111111",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-11111111",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "J.D.",
+        "age": 68,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Diltiazem",
+        "who_dd_code": "WD-000101",
+        "indication": "atrial fibrillation",
+        "dose": "120mg"
+      },
+      "reaction": {
+        "meddra_pt": "Hypotension",
+        "meddra_code": "10021097",
+        "onset_date": "2026-05-02",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 68-years-old male patient (J.D.) experienced severe hypotension and dizziness following administration of Diltiazem prescribed for atrial fibrillation. Onset: 2026-05-02. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Hypotension (10021097)."
+    },
+    "created_at": "2026-07-13T11:15:03.377Z",
+    "updated_at": "2026-07-13T11:15:03.377Z"
+  },
+  "3400c2fa-a7c0-4092-bdc4-98e9cb0ee8b3": {
+    "submission_id": "3400c2fa-a7c0-4092-bdc4-98e9cb0ee8b3",
+    "case_id": "22222222-2222-4222-8222-222222222222",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-22222222",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "M.K.",
+        "age": 55,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Metformin",
+        "who_dd_code": "WD-000102",
+        "indication": "type 2 diabetes",
+        "dose": "1000mg BID"
+      },
+      "reaction": {
+        "meddra_pt": "Lactic acidosis",
+        "meddra_code": "10023676",
+        "onset_date": "2026-04-18",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 55-years-old female patient (M.K.) experienced lactic acidosis with severe fatigue and rapid breathing following administration of Metformin prescribed for type 2 diabetes. Onset: 2026-04-18. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Lactic acidosis (10023676)."
+    },
+    "created_at": "2026-07-13T11:15:03.582Z",
+    "updated_at": "2026-07-13T11:15:03.582Z"
+  },
+  "b991ec98-efad-4b8d-a280-0b0aa7c2e4ac": {
+    "submission_id": "b991ec98-efad-4b8d-a280-0b0aa7c2e4ac",
+    "case_id": "33333333-3333-4333-8333-333333333333",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-33333333",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "R.S.",
+        "age": 60,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Atorvastatin",
+        "who_dd_code": "WD-000103",
+        "indication": "hypercholesterolaemia",
+        "dose": "40mg"
+      },
+      "reaction": {
+        "meddra_pt": "Myalgia",
+        "meddra_code": "10028411",
+        "onset_date": "2026-05-10",
+        "outcome": "not_recovered",
+        "seriousness": {
+          "serious": false,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 60-years-old male patient (R.S.) experienced muscle pain in thighs and shoulders following administration of Atorvastatin prescribed for hypercholesterolaemia. Onset: 2026-05-10. Outcome: not_recovered. The event was assessed as non_serious, coded to MedDRA PT Myalgia (10028411)."
+    },
+    "created_at": "2026-07-13T11:15:03.818Z",
+    "updated_at": "2026-07-13T11:15:03.818Z"
+  },
+  "04773b70-36f7-4a7d-95eb-4182c8e7d938": {
+    "submission_id": "04773b70-36f7-4a7d-95eb-4182c8e7d938",
+    "case_id": "44444444-4444-4444-8444-444444444444",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-44444444",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "pharmacist",
+      "patient": {
+        "initials": "A.B.",
+        "age": 72,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Warfarin",
+        "who_dd_code": "WD-000104",
+        "indication": "atrial fibrillation",
+        "dose": "5mg daily"
+      },
+      "reaction": {
+        "meddra_pt": "Gastrointestinal haemorrhage",
+        "meddra_code": "10017955",
+        "onset_date": "2026-03-28",
+        "outcome": "recovered",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 72-years-old female patient (A.B.) experienced gastrointestinal hemorrhage, INR 6.8 following administration of Warfarin prescribed for atrial fibrillation. Onset: 2026-03-28. Outcome: recovered. The event was assessed as serious, coded to MedDRA PT Gastrointestinal haemorrhage (10017955)."
+    },
+    "created_at": "2026-07-13T11:15:04.023Z",
+    "updated_at": "2026-07-13T11:15:04.023Z"
+  },
+  "e19aafbf-fe0e-441e-b42e-cf03566b67ad": {
+    "submission_id": "e19aafbf-fe0e-441e-b42e-cf03566b67ad",
+    "case_id": "55555555-5555-4555-8555-555555555555",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-55555555",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "T.N.",
+        "age": 45,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Lisinopril",
+        "who_dd_code": "WD-000105",
+        "indication": "hypertension",
+        "dose": "10mg"
+      },
+      "reaction": {
+        "meddra_pt": "Angioedema",
+        "meddra_code": "10002424",
+        "onset_date": "2026-05-14",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 45-years-old male patient (T.N.) experienced angioedema (lip and tongue swelling) following administration of Lisinopril prescribed for hypertension. Onset: 2026-05-14. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Angioedema (10002424)."
+    },
+    "created_at": "2026-07-13T11:15:04.203Z",
+    "updated_at": "2026-07-13T11:15:04.203Z"
+  },
+  "cf629822-d633-4553-95ac-2efc2051f747": {
+    "submission_id": "cf629822-d633-4553-95ac-2efc2051f747",
+    "case_id": "66666666-6666-4666-8666-666666666666",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-66666666",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "M.K.",
+        "age": 55,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Metformin",
+        "who_dd_code": "WD-000102",
+        "indication": "type 2 diabetes",
+        "dose": "1000mg BID"
+      },
+      "reaction": {
+        "meddra_pt": "Lactic acidosis",
+        "meddra_code": "10023676",
+        "onset_date": "2026-04-18",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 55-years-old female patient (M.K.) experienced lactic acidosis with fatigue and hyperventilation following administration of Metformin prescribed for type 2 diabetes. Onset: 2026-04-18. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Lactic acidosis (10023676)."
+    },
+    "created_at": "2026-07-13T11:15:04.352Z",
+    "updated_at": "2026-07-13T11:15:04.352Z"
+  },
+  "bee0e5cc-87a4-4876-badb-2e7fe49ebf3d": {
+    "submission_id": "bee0e5cc-87a4-4876-badb-2e7fe49ebf3d",
+    "case_id": "77777777-7777-4777-8777-777777777777",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-77777777",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "L.P.",
+        "age": 50,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "weight management",
+        "dose": "0.5mg weekly"
+      },
+      "reaction": {
+        "meddra_pt": "Vomiting",
+        "meddra_code": "10047700",
+        "onset_date": "2026-05-05",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": false,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 50-years-old female patient (L.P.) experienced persistent nausea and vomiting following administration of Semaglutide prescribed for weight management. Onset: 2026-05-05. Outcome: recovering. The event was assessed as non_serious, coded to MedDRA PT Vomiting (10047700)."
+    },
+    "created_at": "2026-07-13T11:15:04.515Z",
+    "updated_at": "2026-07-13T11:15:04.515Z"
+  },
+  "196a43ba-82c7-40a1-9373-f7f6d1f42e4f": {
+    "submission_id": "196a43ba-82c7-40a1-9373-f7f6d1f42e4f",
+    "case_id": "88888888-8888-4888-8888-888888888888",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-88888888",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "G.H.",
+        "age": 47,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "type 2 diabetes",
+        "dose": "1mg weekly"
+      },
+      "reaction": {
+        "meddra_pt": "Pancreatitis acute",
+        "meddra_code": "10033647",
+        "onset_date": "2026-05-20",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 47-years-old male patient (G.H.) experienced acute pancreatitis (lipase 8x ULN) following administration of Semaglutide prescribed for type 2 diabetes. Onset: 2026-05-20. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Pancreatitis acute (10033647)."
+    },
+    "created_at": "2026-07-13T11:15:04.675Z",
+    "updated_at": "2026-07-13T11:15:04.675Z"
+  },
+  "8809aa7f-23bf-4849-98c4-aef6307fb4d1": {
+    "submission_id": "8809aa7f-23bf-4849-98c4-aef6307fb4d1",
+    "case_id": "99999999-9999-4999-8999-999999999999",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-99999999",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "D.M.",
+        "age": 52,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "type 2 diabetes",
+        "dose": null
+      },
+      "reaction": {
+        "meddra_pt": "Pancreatitis acute",
+        "meddra_code": "10033647",
+        "onset_date": "2026-05-22",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 52-years-old female patient (D.M.) experienced acute pancreatitis following administration of Semaglutide prescribed for type 2 diabetes. Onset: 2026-05-22. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Pancreatitis acute (10033647)."
+    },
+    "created_at": "2026-07-13T11:15:04.830Z",
+    "updated_at": "2026-07-13T11:15:04.830Z"
+  },
+  "3b681313-6811-4561-928c-4d842ab3094e": {
+    "submission_id": "3b681313-6811-4561-928c-4d842ab3094e",
+    "case_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-AAAAAAAA",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "E.W.",
+        "age": 61,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Semaglutide",
+        "who_dd_code": "WD-000106",
+        "indication": "weight management",
+        "dose": "2.4mg weekly"
+      },
+      "reaction": {
+        "meddra_pt": "Pancreatitis acute",
+        "meddra_code": "10033647",
+        "onset_date": "2026-05-25",
+        "outcome": "not_recovered",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 61-years-old male patient (E.W.) experienced necrotising acute pancreatitis, organ support following administration of Semaglutide prescribed for weight management. Onset: 2026-05-25. Outcome: not_recovered. The event was assessed as serious, coded to MedDRA PT Pancreatitis acute (10033647)."
+    },
+    "created_at": "2026-07-13T11:15:05.006Z",
+    "updated_at": "2026-07-13T11:15:05.006Z"
+  },
+  "6ebe8ca3-5eff-437d-92c3-aa1e60cc7ca7": {
+    "submission_id": "6ebe8ca3-5eff-437d-92c3-aa1e60cc7ca7",
+    "case_id": "13d86682-e21f-4a64-80a7-318ced8a6e85",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-13D86682",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "L.C.",
+        "age": 42,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Azithromycin",
+        "who_dd_code": "WD-000111",
+        "indication": "",
+        "dose": "500 mg"
+      },
+      "reaction": {
+        "meddra_pt": "Dizziness",
+        "meddra_code": "10013573",
+        "onset_date": "2026-06-25",
+        "outcome": "Resolved after emergency department treatment",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": true
+          }
+        }
+      },
+      "narrative": "A 42-year-old female patient (initials L.C.) developed generalized hives and shortness of breath approximately 45 minutes after taking Azithromycin 500 mg. The event onset was reported as 2026-06-25. The patient was treated in the emergency department, and her symptoms subsequently resolved. The case was reported by Dr. Lisa Carter, a physician. The case has been assessed as serious, warranting expedited reporting, based on the life-threatening and other medically important criteria; the clinical presentation of respiratory compromise with urticaria following drug exposure is consistent with a potentially life-threatening acute allergic/anaphylactic reaction requiring emergency intervention. No death, disability, congenital anomaly, or inpatient hospitalization was recorded. It should be noted that the applied MedDRA coding (term 'Dizziness') was flagged as needing review, as it does not adequately reflect the reported symptoms of urticaria and dyspnoea; the confidence in this coding was low."
+    },
+    "created_at": "2026-07-14T04:10:01.766Z",
+    "updated_at": "2026-07-14T04:10:01.766Z"
+  },
+  "16d2ea6c-0b6f-4514-9043-a1bcf0c070b9": {
+    "submission_id": "16d2ea6c-0b6f-4514-9043-a1bcf0c070b9",
+    "case_id": "5a6a5ee6-ab36-4cca-80e3-e2440d1ecc92",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-5A6A5EE6",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "",
+        "age": 66,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Losartan",
+        "who_dd_code": null,
+        "indication": "",
+        "dose": "50 mg once daily"
+      },
+      "reaction": {
+        "meddra_pt": "Hypotension",
+        "meddra_code": "10021097",
+        "onset_date": "2026-06-26",
+        "outcome": "Hospitalized for observation",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": true
+          }
+        }
+      },
+      "narrative": "This case concerns a 66-year-old male patient who experienced dizziness, symptomatic hypotension, and a syncopal episode following initiation of Losartan 50 mg once daily administered orally. The event had an onset date of 2026-06-26. Following the events, the patient was hospitalized for observation. The reporter was Dr. Rahul Verma, a physician. The reported symptom cluster was coded to the MedDRA term Hypotension (MedDRA code 10021097); this coding was flagged as needing review with a confidence of 0.55, as the candidate list lacked a direct term for syncope and Hypotension was the most defensible single term matching the explicit 'symptomatic hypotension' component. The case was assessed as serious with an expedited reporting priority. The seriousness criteria met were hospitalization and other medically important condition. The event did not result in death, was not life-threatening, and did not involve disability or congenital anomaly. The hospitalization was for observation only, and the syncopal episode with symptomatic hypotension was considered a medically important event that could have led to serious injury and required medical intervention/monitoring."
+    },
+    "created_at": "2026-07-14T06:15:40.926Z",
+    "updated_at": "2026-07-14T06:15:40.926Z"
+  },
+  "31c97114-f14a-44e6-bcc0-d2722de336af": {
+    "submission_id": "31c97114-f14a-44e6-bcc0-d2722de336af",
+    "case_id": "13d86682-e21f-4a64-80a7-318ced8a6e85",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-13D86682",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "D.L.C",
+        "age": 42,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Azithromycin",
+        "who_dd_code": "WD-000111",
+        "indication": "",
+        "dose": "500 mg"
+      },
+      "reaction": {
+        "meddra_pt": "Dizziness",
+        "meddra_code": "10013573",
+        "onset_date": "2026-06-25",
+        "outcome": "resolved",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": true
+          }
+        }
+      },
+      "narrative": "This case describes a 42-year-old female patient (initials D.L.C, weight 33 kg) who developed generalized hives and shortness of breath approximately 45 minutes after taking the suspect drug Azithromycin 500 mg administered orally. The event onset date was 2026-06-25. The patient was treated in the emergency department, and her symptoms resolved. The case was reported by Dr. Lisa Carter, a physician. The event was assessed as serious, with an expedited priority, on the basis of the life-threatening and other medically important seriousness criteria; the reported reaction of generalized hives with shortness of breath was considered consistent with an acute systemic allergic/anaphylactic reaction involving respiratory compromise. Medical coding of the reported symptoms was flagged as needing review, as the assigned MedDRA term (Dizziness) was noted to poorly capture the reported presentation of urticaria and dyspnoea, and one coding entry was left without an assigned MedDRA term."
+    },
+    "created_at": "2026-07-14T06:24:30.437Z",
+    "updated_at": "2026-07-14T06:24:30.437Z"
+  },
+  "a6ed486d-3d36-473f-8e2e-1b22f414fecc": {
+    "submission_id": "a6ed486d-3d36-473f-8e2e-1b22f414fecc",
+    "case_id": "33333333-3333-4333-8333-333333333333",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-33333333",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "R.S.",
+        "age": 60,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Atorvastatin",
+        "who_dd_code": "WD-000103",
+        "indication": "hypercholesterolaemia",
+        "dose": "40mg"
+      },
+      "reaction": {
+        "meddra_pt": "Myalgia",
+        "meddra_code": "10028411",
+        "onset_date": "2026-05-10",
+        "outcome": "not_recovered",
+        "seriousness": {
+          "serious": false,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 60-years-old male patient (R.S.) experienced muscle pain in thighs and shoulders following administration of Atorvastatin prescribed for hypercholesterolaemia. Onset: 2026-05-10. Outcome: not_recovered. The event was assessed as non_serious, coded to MedDRA PT Myalgia (10028411)."
+    },
+    "created_at": "2026-07-14T07:15:59.588Z",
+    "updated_at": "2026-07-14T07:15:59.588Z"
+  },
+  "6fb3dde4-2aaa-41f3-a5dc-ff600c45c8f9": {
+    "submission_id": "6fb3dde4-2aaa-41f3-a5dc-ff600c45c8f9",
+    "case_id": "5a6a5ee6-ab36-4cca-80e3-e2440d1ecc92",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-5A6A5EE6",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "physician",
+      "patient": {
+        "initials": "NA",
+        "age": 66,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Losartan",
+        "who_dd_code": null,
+        "indication": "NA",
+        "dose": "50 mg once daily"
+      },
+      "reaction": {
+        "meddra_pt": "Hypotension",
+        "meddra_code": "10021097",
+        "onset_date": "2026-06-26",
+        "outcome": "Hospitalized for observation",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "This case concerns a 66-year-old male patient who was treated with Losartan 50 mg once daily, administered orally. Following the start of Losartan, the patient developed dizziness, symptomatic hypotension, and a syncopal episode. The event onset date was 2026-06-26. The patient was hospitalized for observation as the outcome of the event. The reported symptom cluster was coded to the MedDRA term Hypotension (code 10021097), which was flagged as needing review with a confidence of 0.55, as the coding candidate list lacked a direct term for the syncope component. The case was assessed as serious with expedited priority, meeting the hospitalization seriousness criterion; death, life-threatening, disability, congenital anomaly, and other medically important criteria were not met. The case was reported by Dr. Rahul Verma, a physician."
+    },
+    "created_at": "2026-07-14T08:55:52.501Z",
+    "updated_at": "2026-07-14T08:55:52.501Z"
+  },
+  "83f7b135-fac3-4e93-8a13-54819c8d6067": {
+    "submission_id": "83f7b135-fac3-4e93-8a13-54819c8d6067",
+    "case_id": "0730df8e-7d4f-4d12-943e-437a386a4a92",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-0730DF8E",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "N/A",
+        "age": 34,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Amoxicillin",
+        "who_dd_code": "WD-000108",
+        "indication": "",
+        "dose": "500mg"
+      },
+      "reaction": {
+        "meddra_pt": "Angioedema",
+        "meddra_code": "10002424",
+        "onset_date": "2026-07-14",
+        "outcome": "resolving",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": true
+          }
+        }
+      },
+      "narrative": "A 34-year-old female patient (weight 250 kg) developed a widespread itchy rash and facial swelling approximately 2 hours after taking Amoxicillin 500mg administered orally. The event had an onset date of 2026-07-14. The medication was discontinued immediately, and the patient was treated with antihistamines and monitored, with symptoms resolving. The event was medically coded as Angioedema (MedDRA code 10002424); this coding was noted as a partial match requiring review, as the itchy rash/urticaria component was not fully captured by available candidate terms. The case was assessed as serious with expedited priority, meeting the 'other medically important' seriousness criterion, on the basis that a hypersensitivity reaction with widespread rash plus facial swelling occurring within 2 hours of a known allergen could have progressed to anaphylaxis and required medical intervention. No death, hospitalization, life-threatening event, disability, or congenital anomaly was reported. The event outcome was resolving. The case was reported by Sumit Shinde, a consumer."
+    },
+    "created_at": "2026-07-14T16:32:45.144Z",
+    "updated_at": "2026-07-14T16:32:45.144Z"
+  },
+  "a7292819-3d55-4e3b-9ddc-f4e844a83062": {
+    "submission_id": "a7292819-3d55-4e3b-9ddc-f4e844a83062",
+    "case_id": "e8369689-be4d-4ab0-91ee-49f256f74522",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-E8369689",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": ".!",
+      "patient": {
+        "initials": ",",
+        "age": 34,
+        "age_unit": "years",
+        "sex": "female"
+      },
+      "suspect_drug": {
+        "name": "Amoxicillin",
+        "who_dd_code": "WD-000108",
+        "indication": ",",
+        "dose": "500mg"
+      },
+      "reaction": {
+        "meddra_pt": "Angioedema",
+        "meddra_code": "10002424",
+        "onset_date": "2026-07-14",
+        "outcome": "Resolving",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": true
+          }
+        }
+      },
+      "narrative": "A 34-year-old female patient (weight 255 kg) developed a widespread itchy rash and facial swelling approximately 2 hours after taking the suspect drug Amoxicillin 500 mg administered by the oral route. The event onset date was 2026-07-14. The medication was discontinued immediately, and the patient was treated with antihistamines and monitored. The event has been medically coded to the MedDRA preferred term Angioedema (MedDRA code 10002424); this coding was flagged for review with a confidence of 0.5 because the compound symptom (itchy rash and facial swelling) could not be fully captured by a single term. The case has been assessed as serious with expedited priority, meeting the 'other medically important' seriousness criterion, as the facial swelling/angioedema with widespread rash after amoxicillin represents a potentially serious hypersensitivity reaction that could progress to anaphylaxis and required medical intervention. No death, life-threatening event, hospitalization, disability, or congenital anomaly was reported. The event outcome is reported as resolving. The reporter was Rajnish Tiwari."
+    },
+    "created_at": "2026-07-15T06:25:14.182Z",
+    "updated_at": "2026-07-15T06:25:14.182Z"
+  },
+  "d3733749-1ed2-4257-8e76-1c13e822bcbe": {
+    "submission_id": "d3733749-1ed2-4257-8e76-1c13e822bcbe",
+    "case_id": "55555555-5555-4555-8555-555555555555",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-55555555",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "consumer",
+      "patient": {
+        "initials": "T.N.",
+        "age": 45,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Lisinopril",
+        "who_dd_code": "WD-000105",
+        "indication": "hypertension",
+        "dose": "10mg"
+      },
+      "reaction": {
+        "meddra_pt": "Angioedema",
+        "meddra_code": "10002424",
+        "onset_date": "2026-05-14",
+        "outcome": "recovering",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": true,
+            "life_threatening": false,
+            "congenital_anomaly": false,
+            "other_medically_important": false
+          }
+        }
+      },
+      "narrative": "A 45-years-old male patient (T.N.) experienced angioedema (lip and tongue swelling) following administration of Lisinopril prescribed for hypertension. Onset: 2026-05-14. Outcome: recovering. The event was assessed as serious, coded to MedDRA PT Angioedema (10002424)."
+    },
+    "created_at": "2026-07-15T06:51:48.888Z",
+    "updated_at": "2026-07-15T06:51:48.888Z"
+  },
+  "b0971a70-d425-49f1-9534-3134fc75c1d5": {
+    "submission_id": "b0971a70-d425-49f1-9534-3134fc75c1d5",
+    "case_id": "0a7f2d9a-24a2-4136-9060-c3f6d812e275",
+    "status": "pending_review",
+    "validation": {
+      "valid": true,
+      "missing": [],
+      "invalid": []
+    },
+    "payload": {
+      "safetyreport_id": "PV-0A7F2D9A",
+      "report_type": "e2b_r3",
+      "primary_source_country": null,
+      "reporter_qualification": "Ð",
+      "patient": {
+        "initials": "",
+        "age": 29,
+        "age_unit": "years",
+        "sex": "male"
+      },
+      "suspect_drug": {
+        "name": "Fluoxetine",
+        "who_dd_code": null,
+        "indication": ", ",
+        "dose": "40 mg daily (increased from 20 mg)"
+      },
+      "reaction": {
+        "meddra_pt": "Hypotension",
+        "meddra_code": "10021097",
+        "onset_date": "2026-06-27",
+        "outcome": ", ",
+        "seriousness": {
+          "serious": true,
+          "criteria": {
+            "death": false,
+            "disability": false,
+            "hospitalization": false,
+            "life_threatening": true,
+            "congenital_anomaly": false,
+            "other_medically_important": true
+          }
+        }
+      },
+      "narrative": "This case concerns a 29-year-old male patient with a body weight of 255 kg. The suspect drug was fluoxetine, administered at a dose of 40 mg daily (increased from 20 mg). Following the dose increase, the patient experienced severe agitation, tremor, sweating, and confusion, with serotonin syndrome suspected. The onset of the event occurred on 2026-06-27. The event was medically coded to the MedDRA term Hypotension (code 10021097); however, this coding was assigned with low confidence (0.15) and flagged as needing review, as the coder noted that none of the candidate terms adequately corresponded to the reported symptom cluster suggestive of serotonin syndrome. The case was assessed as serious with an expedited priority, meeting the life-threatening and other medically important seriousness criteria. The rationale noted that suspected serotonin syndrome is a potentially life-threatening condition that can progress to hyperthermia, autonomic instability, seizures, and death if untreated, and is a recognized medically important condition requiring intervention. No fatality, hospitalization, disability, or congenital anomaly was reported. The report was provided by Sumit Shinde (phone 9096969487). No concomitant medications were reported."
+    },
+    "created_at": "2026-07-15T09:24:33.691Z",
+    "updated_at": "2026-07-15T09:24:33.691Z"
+  }
+}

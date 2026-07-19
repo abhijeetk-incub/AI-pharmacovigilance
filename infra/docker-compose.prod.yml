@@ -1,0 +1,92 @@
+# Production-style composition of the whole platform. Build context is the repo
+# root; run from there:
+#   docker compose -f infra/docker-compose.prod.yml up -d --build
+#
+# Provide secrets via an env file (NOT committed): --env-file .env
+# See DEPLOY.md. For real PHI, back the volumes with encrypted storage
+# (infra/ENCRYPTION.md) and route Claude access per your confirmed BAA posture.
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-pv}
+      POSTGRES_USER: ${POSTGRES_USER:-pv_app}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+    volumes:
+      - pv_pgdata:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./db/seed.sql:/docker-entrypoint-initdb.d/02_seed.sql:ro
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U ${POSTGRES_USER:-pv_app} -d ${POSTGRES_DB:-pv}']
+      interval: 5s
+      timeout: 5s
+      retries: 15
+
+  rabbitmq:
+    image: rabbitmq:3.13-management
+    restart: unless-stopped
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER:-pv}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:-pv}
+    healthcheck:
+      test: ['CMD', 'rabbitmq-diagnostics', '-q', 'ping']
+      interval: 10s
+      timeout: 5s
+      retries: 15
+
+  qdrant:
+    image: qdrant/qdrant:v1.12.1
+    restart: unless-stopped
+    volumes:
+      - pv_qdrant:/qdrant/storage
+
+  orchestrator:
+    build:
+      context: ..
+      dockerfile: apps/orchestrator/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres: { condition: service_healthy }
+      rabbitmq: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-pv_app}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-pv}
+      RABBITMQ_URL: amqp://${RABBITMQ_USER:-pv}:${RABBITMQ_PASSWORD:-pv}@rabbitmq:5672
+      QDRANT_URL: http://qdrant:6333
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      VOYAGE_API_KEY: ${VOYAGE_API_KEY:-}
+      ORCHESTRATOR_PORT: '7900'
+    ports:
+      - '7900:7900'
+
+  worker:
+    build:
+      context: ..
+      dockerfile: apps/orchestrator/Dockerfile
+    restart: unless-stopped
+    command: ['pnpm', '--filter', '@pv/orchestrator', 'worker']
+    depends_on:
+      postgres: { condition: service_healthy }
+      rabbitmq: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-pv_app}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-pv}
+      RABBITMQ_URL: amqp://${RABBITMQ_USER:-pv}:${RABBITMQ_PASSWORD:-pv}@rabbitmq:5672
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      VOYAGE_API_KEY: ${VOYAGE_API_KEY:-}
+
+  web:
+    build:
+      context: ..
+      dockerfile: apps/web/Dockerfile
+      args:
+        NEXT_PUBLIC_API_BASE_URL: ${NEXT_PUBLIC_API_BASE_URL:-http://localhost:7900}
+    restart: unless-stopped
+    depends_on:
+      - orchestrator
+    ports:
+      - '3000:3000'
+
+volumes:
+  pv_pgdata:
+  pv_qdrant:

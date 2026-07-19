@@ -1,0 +1,40 @@
+{
+  "name": "@pv/orchestrator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "process-case": "tsx src/cli/process-case.ts",
+    "replay-case": "tsx src/cli/replay-case.ts",
+    "ingest-email": "tsx src/cli/ingest-email.ts",
+    "worker": "tsx src/queue/worker.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "tsx tests/e2e/run.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.0",
+    "@anthropic-ai/sdk": "^0.65.0",
+    "@pv/mcp-document-storage": "workspace:*",
+    "@pv/mcp-email-ingestion": "workspace:*",
+    "@pv/mcp-kit": "workspace:*",
+    "@pv/mcp-notifications": "workspace:*",
+    "@pv/mcp-pv-database": "workspace:*",
+    "@pv/mcp-regulatory-gateway": "workspace:*",
+    "@pv/mcp-terminology": "workspace:*",
+    "@pv/shared": "workspace:*",
+    "amqplib": "^0.10.4",
+    "fastify": "^4.28.1",
+    "langfuse": "^3.38.0",
+    "zod": "^3.23.8",
+    "zod-to-json-schema": "^3.23.1"
+  },
+  "devDependencies": {
+    "@types/amqplib": "^0.10.5",
+    "tsx": "^4.15.6",
+    "typescript": "^5.5.2",
+    "vitest": "^2.0.5"
+  }
+}

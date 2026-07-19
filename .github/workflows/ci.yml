@@ -1,0 +1,73 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install --no-frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint || echo "::warning::lint reported issues"
+
+  e2e:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_DB: pv
+          POSTGRES_USER: pv_app
+          POSTGRES_PASSWORD: pv_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U pv_app -d pv"
+          --health-interval 5s --health-timeout 5s --health-retries 15
+    env:
+      DATABASE_URL: postgresql://pv_app:pv_ci@localhost:5432/pv
+      PV_LLM_MODE: mock
+      PV_EMBED_MODE: mock
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install --no-frozen-lockfile
+      - name: Unit tests
+        run: pnpm --filter @pv/orchestrator test
+      - name: End-to-end suite (seeds DB, runs all 10 cases)
+        run: pnpm test:e2e
+      - name: Upload e2e report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-report
+          path: apps/orchestrator/tests/e2e/report.md
+
+  build-images:
+    runs-on: ubuntu-latest
+    needs: [lint-typecheck]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build orchestrator image
+        run: docker build -f apps/orchestrator/Dockerfile -t pv-orchestrator:ci .
+      - name: Build web image
+        run: docker build -f apps/web/Dockerfile -t pv-web:ci .
+      - name: Build MCP server image (pv-database)
+        run: docker build -f infra/docker/Dockerfile.mcp --build-arg MCP_SERVER=pv-database -t pv-mcp-pv-database:ci .

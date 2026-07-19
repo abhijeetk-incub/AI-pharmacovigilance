@@ -1,0 +1,20 @@
+# Parameterized image to run ANY MCP server standalone (e.g. to expose it over
+# MCP to external clients). By default the orchestrator runs these in-process, so
+# this is only needed for standalone operation.
+#
+#   docker build -f infra/docker/Dockerfile.mcp --build-arg MCP_SERVER=pv-database -t pv-mcp-pv-database .
+#
+# MCP_SERVER is the folder name under apps/mcp-servers (→ package @pv/mcp-<name>).
+FROM node:20-bookworm-slim
+
+RUN corepack enable
+WORKDIR /app
+COPY . .
+RUN pnpm install --no-frozen-lockfile
+
+ARG MCP_SERVER=pv-database
+ENV MCP_SERVER=${MCP_SERVER}
+ENV NODE_ENV=production
+
+# stdio transport — attach a client (or the MCP inspector) to the container's stdio.
+CMD ["sh", "-c", "pnpm --filter @pv/mcp-${MCP_SERVER} start"]

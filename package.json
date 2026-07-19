@@ -1,0 +1,35 @@
+{
+  "name": "pharmacovigilance-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-powered pharmacovigilance multi-agent platform (Claude Agent SDK orchestrator + MCP tool layer + A2A interop)",
+  "packageManager": "pnpm@9.12.0",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter \"./apps/**\" dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint . --ext .ts,.tsx",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,json,md}\"",
+    "db:up": "docker compose --env-file .env -f infra/docker-compose.yml up -d",
+    "db:down": "docker compose --env-file .env -f infra/docker-compose.yml down",
+    "db:migrate": "pnpm --filter @pv/shared db:migrate",
+    "db:seed": "pnpm --filter @pv/shared db:seed",
+    "db:reset": "pnpm --filter @pv/shared db:reset",
+    "test:e2e": "pnpm --filter @pv/orchestrator test:e2e"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^7.13.0",
+    "@typescript-eslint/parser": "^7.13.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.3.2",
+    "tsx": "^4.15.6",
+    "typescript": "^5.5.2"
+  }
+}

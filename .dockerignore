@@ -1,0 +1,14 @@
+node_modules
+**/node_modules
+**/dist
+**/.next
+**/.turbo
+.git
+.env
+.env.*
+*.log
+apps/mcp-servers/*/.mailbox
+apps/mcp-servers/*/.storage
+apps/mcp-servers/*/.outbox
+apps/mcp-servers/*/.submissions
+coverage

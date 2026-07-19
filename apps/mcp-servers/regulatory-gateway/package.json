@@ -1,0 +1,26 @@
+{
+  "name": "@pv/mcp-regulatory-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/server.ts",
+    "./tools": "./src/tools.ts"
+  },
+  "bin": {
+    "pv-mcp-regulatory-gateway": "./src/main.ts"
+  },
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pv/mcp-kit": "workspace:*",
+    "@pv/shared": "workspace:*",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsx": "^4.15.6",
+    "typescript": "^5.5.2"
+  }
+}

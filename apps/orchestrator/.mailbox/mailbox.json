@@ -1,0 +1,40 @@
+{
+  "inbox": [
+  {
+    "id": "pv-case-1012",
+    "from": "dr.rahul.verma@careplushospital.in",
+    "to": "pv-intake@ourcompany.example",
+    "subject": "Possible adverse event - Losartan",
+    "body": "A 66-year-old male experienced dizziness, symptomatic hypotension, and a syncopal episode after initiating Losartan 50 mg once daily. Patient was hospitalized for observation. Event occurred on 2026-06-26.",
+    "received_at": "2026-06-26T08:40:00Z",
+    "unread": true
+  },
+  {
+    "id": "pv-case-1013",
+    "from": "dr.olivia.hughes@stlukesclinic.org",
+    "to": "pv-intake@ourcompany.example",
+    "subject": "Suspected adverse reaction - Fluoxetine",
+    "body": "Reporting a 29-year-old male who developed severe agitation, tremor, sweating, and confusion after Fluoxetine dose was increased from 20 mg to 40 mg daily. Serotonin syndrome was suspected. Onset date: 2026-06-27.",
+    "received_at": "2026-06-27T15:18:00Z",
+    "unread": true
+  },
+  {
+    "id": "pv-case-1014",
+    "from": "dr.david.lee@westsidehospital.org",
+    "to": "pv-intake@ourcompany.example",
+    "subject": "Possible adverse event - Vancomycin",
+    "body": "A 58-year-old female developed flushing, erythema, and pruritus during intravenous Vancomycin infusion. Infusion was stopped and antihistamine therapy administered. Reaction resolved without complications. Event date: 2026-06-28.",
+    "received_at": "2026-06-28T11:05:00Z",
+    "unread": true
+  },
+  {
+    "id": "pv-case-1015",
+    "from": "dr.sophia.nguyen@centralcare.org",
+    "to": "pv-intake@ourcompany.example",
+    "subject": "Suspected adverse reaction - Levetiracetam",
+    "body": "Reporting a 37-year-old female who experienced severe mood changes, irritability, and suicidal ideation within two weeks of starting Levetiracetam 500 mg twice daily. Medication was discontinued and psychiatric evaluation was arranged. Onset date: 2026-06-29.",
+    "received_at": "2026-06-29T13:52:00Z",
+    "unread": true
+  }
+]
+}

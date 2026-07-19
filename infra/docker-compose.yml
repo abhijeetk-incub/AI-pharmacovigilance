@@ -1,0 +1,63 @@
+# Local development infrastructure for the pharmacovigilance platform.
+# Postgres (with pgvector), RabbitMQ, and Qdrant.
+#
+#   docker compose -f infra/docker-compose.yml up -d
+#
+# Encryption-at-rest note (dev): volumes below are plain Docker named volumes.
+# For any environment that touches real patient data, back these with encrypted
+# volumes (LUKS / cloud-provider encrypted EBS/PD) — see infra/ENCRYPTION.md.
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: pv-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-pv}
+      POSTGRES_USER: ${POSTGRES_USER:-pv_app}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_locally}
+    ports:
+      - '${POSTGRES_PORT:-5432}:5432'
+    volumes:
+      - pv_pgdata:/var/lib/postgresql/data
+      # schema.sql runs on first init (idempotent CREATE ... IF NOT EXISTS).
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./db/seed.sql:/docker-entrypoint-initdb.d/02_seed.sql:ro
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U ${POSTGRES_USER:-pv_app} -d ${POSTGRES_DB:-pv}']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  rabbitmq:
+    image: rabbitmq:3.13-management
+    container_name: pv-rabbitmq
+    restart: unless-stopped
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER:-pv}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:-pv}
+    ports:
+      - '5672:5672'
+      - '15672:15672'
+    volumes:
+      - pv_rabbitmq:/var/lib/rabbitmq
+    healthcheck:
+      test: ['CMD', 'rabbitmq-diagnostics', '-q', 'ping']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  qdrant:
+    image: qdrant/qdrant:v1.12.1
+    container_name: pv-qdrant
+    restart: unless-stopped
+    ports:
+      - '6333:6333'
+      - '6334:6334'
+    volumes:
+      - pv_qdrant:/qdrant/storage
+
+volumes:
+  pv_pgdata:
+  pv_rabbitmq:
+  pv_qdrant:

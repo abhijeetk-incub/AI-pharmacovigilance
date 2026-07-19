@@ -1,0 +1,26 @@
+{
+  "name": "@pv/mcp-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/server.ts",
+    "./tools": "./src/tools.ts"
+  },
+  "bin": {
+    "pv-mcp-template": "./src/main.ts"
+  },
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "inspect": "mcp-inspector tsx src/main.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pv/mcp-kit": "workspace:*",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsx": "^4.15.6",
+    "typescript": "^5.5.2"
+  }
+}

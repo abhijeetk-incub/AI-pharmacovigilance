@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(corepack --version)",
+      "Bash(corepack pnpm *)",
+      "Bash(docker --version)",
+      "Bash(psql --version)"
+    ]
+  }
+}
